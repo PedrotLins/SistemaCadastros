@@ -1,0 +1,15 @@
+# Executáveis
+*.exe
+*.out
+
+# Arquivos intermediários de compilação
+*.o
+*.obj
+
+# Diretórios de IDE e editor
+.vscode/
+.idea/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
